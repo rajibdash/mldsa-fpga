@@ -1,6 +1,6 @@
 # ML-DSA and ML-KEM on FPGA
 
-Hardware accelerators for the two NIST post-quantum standards, ML-DSA (FIPS 204, signatures, formerly
+**Hardware accelerators** for the two NIST post-quantum standards, ML-DSA (FIPS 204, signatures, formerly
 CRYSTALS-Dilithium) and ML-KEM (FIPS 203, key encapsulation, formerly CRYSTALS-Kyber), written in
 SystemVerilog, verified with cocotb against Python reference models and NIST ACVP vectors, and running on a
 Digilent Arty A7-35T (Xilinx Artix-7 XC7A35T) with a RISC-V CPU. SLH-DSA (FIPS 205, hash-based signatures,
